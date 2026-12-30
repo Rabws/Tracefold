@@ -1,0 +1,6 @@
+{"ImportPath":"command-line-arguments","Action":"build-output","Output":"# command-line-arguments\n"}
+{"ImportPath":"command-line-arguments","Action":"build-output","Output":"./broken.go:2:9: undefined: missingSymbol\n"}
+{"ImportPath":"command-line-arguments","Action":"build-fail"}
+{"Time":"2026-12-29T10:34:05.749083208-05:00","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-29T10:34:05.749447227-05:00","Action":"output","Package":"command-line-arguments","Output":"FAIL\tcommand-line-arguments [build failed]\n","OutputType":"frame"}
+{"Time":"2026-12-29T10:34:05.749500637-05:00","Action":"fail","Package":"command-line-arguments","Elapsed":0,"FailedBuild":"command-line-arguments"}

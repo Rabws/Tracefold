@@ -1,0 +1,6 @@
+{"Time":"2026-12-29T10:29:21.798120292-05:00","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-29T10:29:21.800687445-05:00","Action":"run","Package":"command-line-arguments","Test":"TestGroup"}
+{"Time":"2026-12-29T10:29:21.800771832-05:00","Action":"output","Package":"command-line-arguments","Test":"TestGroup","Output":"=== RUN   TestGroup\n","OutputType":"frame"}
+{"Time":"2026-12-29T10:29:21.801049561-05:00","Action":"run","Package":"command-line-arguments","Test":"TestGroup/fast"}
+{"Time":"2026-12-29T10:29:21.801054859-05:00","Action":"output","Package":"command-line-arguments","Test":"TestGroup/fast","Output":"=== RUN   TestGroup/fast\n","OutputType":"frame"}
+{"Time":"2026-12-29T10:29:21.801060668-05:00","Action":"output","Package":"command-line-arguments","Test":"TestGroup/fast","Output":"=== PAUSE TestGroup/fast\n","OutputType":"frame"}

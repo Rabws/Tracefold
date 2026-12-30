@@ -1,0 +1,9 @@
+{"Time":"2026-12-29T10:34:08.539028979-05:00","Action":"start","Package":"command-line-arguments"}
+{"Time":"2026-12-29T10:34:08.61311791-05:00","Action":"run","Package":"command-line-arguments","Test":"TestBad"}
+{"Time":"2026-12-29T10:34:08.61539217-05:00","Action":"output","Package":"command-line-arguments","Test":"TestBad","Output":"=== RUN   TestBad\n","OutputType":"frame"}
+{"Time":"2026-12-29T10:34:08.615442566-05:00","Action":"output","Package":"command-line-arguments","Test":"TestBad","Output":"    fail_test.go:3: expected 2, got 1\n","OutputType":"error"}
+{"Time":"2026-12-29T10:34:08.6154519-05:00","Action":"output","Package":"command-line-arguments","Test":"TestBad","Output":"--- FAIL: TestBad (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-29T10:34:08.615455205-05:00","Action":"fail","Package":"command-line-arguments","Test":"TestBad","Elapsed":0}
+{"Time":"2026-12-29T10:34:08.615467263-05:00","Action":"output","Package":"command-line-arguments","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-29T10:34:08.623576119-05:00","Action":"output","Package":"command-line-arguments","Output":"FAIL\tcommand-line-arguments\t0.035s\n","OutputType":"frame"}
+{"Time":"2026-12-29T10:34:08.623797112-05:00","Action":"fail","Package":"command-line-arguments","Elapsed":0.085}

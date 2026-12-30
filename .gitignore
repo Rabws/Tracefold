@@ -1,0 +1,7 @@
+_build/
+node_modules/
+report.html
+result.json
+__pycache__/
+.pytest_cache/
+.DS_Store

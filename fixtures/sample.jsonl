@@ -1,0 +1,8 @@
+{"pytest_version": "9.2.0", "$report_type": "SessionStart"}
+{"outcome": "passed", "longrepr": null, "result": null, "sections": [], "nodeid": "", "$report_type": "CollectReport"}
+{"outcome": "passed", "longrepr": null, "result": null, "sections": [], "nodeid": "test_sample.py", "$report_type": "CollectReport"}
+{"outcome": "passed", "longrepr": null, "result": null, "sections": [], "nodeid": ".", "$report_type": "CollectReport"}
+{"location": ["test_sample.py", 0, "test_ok"], "keywords": {"test_ok": 1, "test_sample.py": 1, "fixtures": 1, "": 1}, "outcome": "passed", "longrepr": null, "when": "setup", "user_properties": [], "sections": [], "duration": 0.00014302600015980715, "start": 1798558139.804323, "stop": 1798558139.8044667, "nodeid": "test_sample.py::test_ok", "$report_type": "TestReport"}
+{"location": ["test_sample.py", 0, "test_ok"], "keywords": {"test_ok": 1, "test_sample.py": 1, "fixtures": 1, "": 1}, "outcome": "passed", "longrepr": null, "when": "call", "user_properties": [], "sections": [], "duration": 0.0001022840001496661, "start": 1798558139.8046622, "stop": 1798558139.8047647, "nodeid": "test_sample.py::test_ok", "$report_type": "TestReport"}
+{"location": ["test_sample.py", 0, "test_ok"], "keywords": {"test_ok": 1, "test_sample.py": 1, "fixtures": 1, "": 1}, "outcome": "passed", "longrepr": null, "when": "teardown", "user_properties": [], "sections": [], "duration": 0.00014382699987436354, "start": 1798558139.8070962, "stop": 1798558139.807241, "nodeid": "test_sample.py::test_ok", "$report_type": "TestReport"}
+{"exitstatus": 0, "$report_type": "SessionFinish"}
